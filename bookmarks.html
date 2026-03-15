@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultra Compact</title>
+    <style>
+        
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+                line-height: 1.2;
+                max-width: 1800px;
+                margin: 4px 0;
+                padding: 0 4px;
+                background: #1a1a1a;
+                color: #e0e0e0;
+            }
+            .category {
+                margin-bottom: 6px;
+            }
+            h2 {
+                margin: 0 0 2px 0;
+                color: #ff0000;
+                border-bottom: 1px dotted #333;
+            }
+            .directory-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+                gap: 0 6px;
+            }
+            .item {
+                white-space: normal;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                padding: 1px 0;
+            }
+            a {
+                color: #ccc;
+                text-decoration: none;
+            }
+            a:hover {
+                color: #fff;
+                text-decoration: underline;
+            }
+            a.highlight {
+                color: #90EE90;
+            }
+            .meta {
+                color: #666;
+                margin-left: 2px;
+            }
+            
+            /* Mobile-first approach */
+            body { font-size: 11px; }
+            h2 { font-size: 11px; }
+            .meta { font-size: 9px; }
+            
+            /* Desktop styles */
+            @media (min-width: 768px) {
+                body { font-size: 13px; }
+                h2 { font-size: 13px; }
+                .meta { font-size: 11px; }
+                .directory-grid {
+                    grid-template-columns: repeat(2, minmax(280px, 1fr));
+                    gap: 0 2px;
+                    max-width: 800px;
+                    margin: 0;
+                }
+                .item {
+                    padding: 1px 2px;
+                }
+            }
+        
+    </style>
+</head>
+<body>
+    <main>
+        
+                   <div id="home" class="category">
+                       <h2>Home</h2>
+                       <div class="directory-grid">
+                           
+                       <div class="item">
+                           <a href="http://furinkazan.co/">Furinkazan.io</a>
+                           <span class="meta"></span>
+                       </div>
+                       </div>
+                   </div>
+
+                   <div id="localized_llms" class="category">
+                       <h2>Localized LLMs</h2>
+                       <div class="directory-grid">
+                           
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=bq1Plo2RhYI">Local RAG agents with Llama3.2-3B (LangChain)</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://youtu.be/pL80d6F4gxI?si=a5rf1CLbYCytwbVu">Set up Llama 3.2 locally (零度解說)</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=vRVHDWSQ0Y4">Installing WebUI for Ollama and OpenAI API</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://youtu.be/3UQ7GY9hNwk?si=QlBz6z2Jt_ytFeiB">Fine Tuning a model with MLX for Ollama (Matt Williams)</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://youtu.be/aJ064KCr7OU?si=b6fTBoyp6EhFxIhn">Meta&#x27;s tutorial on Ollama (AI at Meta)</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=2VljMU26Zq4">Nvidia Jetson Orin Nano: Google Gemma 2 (Cytron Technologies)</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       </div>
+                   </div>
+
+                   <div id="n8n" class="category">
+                       <h2>n8n</h2>
+                       <div class="directory-grid">
+                           
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=ZHH3sr234zY">n8n Master Class by Nate Herk</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=7UvGfxlwg0c">n8n &amp; Flowise Document store (Gucci)</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=V_0dNE-H2gw&amp;t=10s">Run all your AI localled via n8n-io (Cole Medin)</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       </div>
+                   </div>
+
+                   <div id="machine_learning" class="category">
+                       <h2>Machine Learning</h2>
+                       <div class="directory-grid">
+                           
+                       <div class="item">
+                           <a href="https://youtube.com/shorts/_sqS_o9D0ag?si=RmPE7zHGt7nMv9Tm">Yandex LLM compression</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=vRTcE19M-KE">Compound systems by Chris Potts</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=2orxyu8c7Ek">Run Llama3.1 locally with Ollama &amp; n8n (AI Workshop)</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       </div>
+                   </div>
+
+                   <div id="cryptos" class="category">
+                       <h2>Cryptos</h2>
+                       <div class="directory-grid">
+                           
+                       <div class="item">
+                           <a href="https://x.com/Defi_Maestro/status/1874015744268394752">Defi Maestro</a>
+                           <span class="meta">Twitter</span>
+                       </div>
+                       </div>
+                   </div>
+
+                   <div id="coders" class="category">
+                       <h2>Coders</h2>
+                       <div class="directory-grid">
+                           
+                       <div class="item">
+                           <a href="https://www.youtube.com/@bhancock_ai/videos">Code with Brandon</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       </div>
+                   </div>
+
+                   <div id="langchain" class="category">
+                       <h2>Langchain</h2>
+                       <div class="directory-grid">
+                           
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=yF9kGESAi3M">LangChain 101</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://x.com/virattt/status/1870513142981353703?s=46&amp;t=VfbisgOYYal6Cb9DenKChg">AI agent hedge funds (@virattt)</a>
+                           <span class="meta">X</span>
+                       </div>
+                       </div>
+                   </div>
+
+                   <div id="tech_elites" class="category">
+                       <h2>Tech Elites</h2>
+                       <div class="directory-grid">
+                           
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=oriIvbUwh2I">Databricks CEO on AI future</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       </div>
+                   </div>
+
+                   <div id="traders/investors" class="category">
+                       <h2>Traders/Investors</h2>
+                       <div class="directory-grid">
+                           
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=roCkJvtSAb4">Michael Howell - Liquidity Crunch threatens Everything Bubble</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=tgBfzSc-W4Q" class="highlight">Cem Karsan - 30%-40% Market Decline Possible. Yields will pass 6%</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=FWV8lCKWd8A">Cem Karsan - Bleak Decade Ahead</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=wchyQ-XoBlE">Scott Bessent - Macro Haven (Capital Allocators)</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=kSBkxsstbVg&amp;t=102s">Scott Bessent in Money Maze Podcast</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://youtu.be/oM-p30wA10Y?si=kZaVlzE7qIes8pOK">Marc Rowan Yahoo Interviews</a>
+                           <span class="meta"></span>
+                       </div>
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=h8K6tXU4iTs">Felix Zulauf&#x27;s Big Calls for 2025 and Beyond</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       </div>
+                   </div>
+
+                   <div id="ai_hardware" class="category">
+                       <h2>AI Hardware</h2>
+                       <div class="directory-grid">
+                           
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=_aqMdhAgGG8" class="highlight">Tenstorrent Jim Keller</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://youtu.be/PTKVOVJ18ZY?si=mZlRcfmqL17oFpxX">Tenstorrent Keith Witek</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       </div>
+                   </div>
+
+                   <div id="physics" class="category">
+                       <h2>Physics</h2>
+                       <div class="directory-grid">
+                           
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=o-879Tbn5Ww">Stephen Wolfram on Time</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       </div>
+                   </div>
+
+                   <div id="interests" class="category">
+                       <h2>Interests</h2>
+                       <div class="directory-grid">
+                           
+                       <div class="item">
+                           <a href="https://www.youtube.com/shorts/40uxK4Xtv44">Peter Cullen - Hold on to your dreams</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://www.youtube.com/watch?v=bEbI_dFViyM">Richard Zeckhauser (Setting Trick)</a>
+                           <span class="meta">Youtube</span>
+                       </div>
+                       <div class="item">
+                           <a href="https://www.youtube.com/@siwensekai/videos">司文的不思議世界</a>
+                           <span class="meta"></span>
+                       </div>
+                       </div>
+                   </div>
+    </main>
+</body>
+</html>
